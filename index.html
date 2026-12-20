@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NUVYRA creates modern websites and digital solutions for growing businesses.">
+<title>NUVYRA | Digital Solutions</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,sans-serif;
+  background:#08051b;color:#f5f1ff;
+  line-height:1.6;
+}
+nav{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:18px 7%;background:#0d0825;
+  border-bottom:1px solid #39206c;
+  position:sticky;top:0;z-index:10;flex-wrap:wrap;gap:12px
+}
+.logo{font-size:25px;font-weight:bold;color:#bd8aff}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+nav a:hover{color:#bd8aff}
+.hero{
+  min-height:75vh;display:flex;align-items:center;
+  padding:70px 8%;gap:35px;
+  background:radial-gradient(circle at 75% 30%,#35106b,transparent 45%);
+}
+.hero-content{max-width:650px}
+.tag{color:#c99aff;letter-spacing:3px}
+h1{font-size:clamp(48px,8vw,85px);line-height:1.05;margin:18px 0}
+h1 span{color:#ae65ff}
+p{color:#c5bbdf}
+.btn{
+  display:inline-block;margin-top:22px;padding:13px 25px;
+  background:linear-gradient(120deg,#7024df,#b45cff);
+  color:white;text-decoration:none;border:0;border-radius:9px;
+  cursor:pointer;font-weight:bold
+}
+.btn:hover{opacity:.85}
+section{padding:75px 8%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:34px;margin-bottom:8px}
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px
+}
+.card{
+  background:#15102e;border:1px solid #432477;
+  border-radius:14px;padding:25px;
+  transition:.2s
+}
+.card:hover{transform:translateY(-5px);border-color:#b45cff}
+.card h3{margin:12px 0}
+.icon{font-size:32px;color:#c28bff}
+.portfolio .card{background:linear-gradient(145deg,#21104c,#100c28)}
+.about{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:35px;align-items:center
+}
+.about-box{
+  min-height:260px;display:grid;place-items:center;
+  font-size:40px;font-weight:bold;color:#c18aff;
+  background:linear-gradient(135deg,#25105b,#6022a7);
+  border-radius:16px;border:1px solid #9250df
+}
+form{display:grid;gap:13px;max-width:650px;margin:auto}
+input,textarea,select{
+  width:100%;padding:14px;border-radius:8px;
+  border:1px solid #56338a;background:#110c29;
+  color:white;font:inherit
+}
+textarea{min-height:110px;resize:vertical}
+footer{
+  padding:30px 8%;text-align:center;
+  background:#0d0825;border-top:1px solid #39206c
+}
+.note{font-size:13px;margin-top:12px}
+@media(max-width:700px){
+  nav{justify-content:center}
+  .hero{min-height:65vh;padding:55px 7%}
+  .about{grid-template-columns:1fr}
+  section{padding:55px 7%}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">NUVYRA</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">INNOVATE • DEVELOP • GROW</div>
+    <h1>Build Your <span>Digital</span> Future.</h1>
+    <p>
+      NUVYRA creates modern, responsive and powerful websites
+      to help businesses grow in the digital world.
+    </p>
+    <a class="btn" href="#contact">Get Started →</a>
+  </div>
+</section>
+
+<section id="services">
+  <div class="heading">
+    <h2>Our Services</h2>
+    <p>Everything your business needs to grow online.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <div class="icon">💻</div>
+      <h3>Website Development</h3>
+      <p>Modern and responsive websites for your business.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🛡️</div>
+      <h3>Web Applications</h3>
+      <p>Powerful web applications built around your needs.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🎨</div>
+      <h3>UI/UX Design</h3>
+      <p>Beautiful and user-friendly digital experiences.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🛒</div>
+      <h3>E-Commerce</h3>
+      <p>Online stores designed to help you sell more.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🚀</div>
+      <h3>SEO Optimization</h3>
+      <p>Improve your website's search visibility.</p>
+    </div>
+    <div class="card">
+      <div class="icon">☁️</div>
+      <h3>Cloud Solutions</h3>
+      <p>Scalable solutions for your digital projects.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="portfolio">
+  <div class="heading">
+    <h2>Our Portfolio</h2>
+    <p>Some examples of the work we can create.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🏢</div>
+      <h3>Business Website</h3>
+      <p>A professional online presence for a company.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🛍️</div>
+      <h3>E-Commerce Store</h3>
+      <p>A modern online shopping experience.</p>
+    </div>
+    <div class="card">
+      <div class="icon">📊</div>
+      <h3>Admin Dashboard</h3>
+      <p>A clean dashboard for managing information.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <div>
+      <h2>About NUVYRA</h2>
+      <p>
+        We believe technology should help businesses move forward.
+        Our goal is to build digital experiences that are modern,
+        reliable and easy to use.
+      </p>
+      <p style="margin-top:15px">
+        Innovation, quality and customer satisfaction are at the
+        heart of everything we do.
+      </p>
+      <a class="btn" href="#contact">Work With Us</a>
+    </div>
+    <div class="about-box">NUVYRA</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="heading">
+    <h2>Start Your Project</h2>
+    <p>Tell us what you need and let's discuss your idea.</p>
+  </div>
+
+  <form id="projectForm">
+    <input name="name" placeholder="Your Full Name" required maxlength="100">
+    <input name="email" type="email" placeholder="Your Email Address" required>
+    <input name="company" placeholder="Company Name (Optional)">
+    <select name="type" required>
+      <option value="">Select Website Type</option>
+      <option>Business Website</option>
+      <option>E-Commerce Website</option>
+      <option>Portfolio Website</option>
+      <option>Web Application</option>
+      <option>Other</option>
+    </select>
+    <textarea name="details" placeholder="Describe your project and requirements..." required></textarea>
+    <button class="btn" type="submit">Submit Project Request →</button>
+    <p class="note" id="formMessage">
+      Note: Connect a secure backend or form service to receive submissions.
+    </p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="logo">NUVYRA</div>
+  <p>Innovate • Develop • Grow</p>
+  <p class="note">© 2026 NUVYRA. All Rights Reserved.</p>
+</footer>
+
+<script>
+"use strict";
+
+document.getElementById("projectForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  document.getElementById("formMessage").textContent =
+    "Your form is ready, but a secure backend is required to send your request. No data has been sent.";
+});
+</script>
+
+</body>
+</html>
