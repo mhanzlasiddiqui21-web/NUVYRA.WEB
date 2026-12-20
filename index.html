@@ -1,243 +1,233 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="NUVYRA creates modern websites and digital solutions for growing businesses.">
-<title>NUVYRA | Digital Solutions</title>
-
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NUVYRA — premium web development and digital solutions.">
+<meta name="theme-color" content="#08051b">
+<title>NUVYRA — Web Development & Digital Solutions</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:Arial,sans-serif;
-  background:#08051b;color:#f5f1ff;
-  line-height:1.6;
-}
-nav{
-  display:flex;justify-content:space-between;align-items:center;
-  padding:18px 7%;background:#0d0825;
-  border-bottom:1px solid #39206c;
-  position:sticky;top:0;z-index:10;flex-wrap:wrap;gap:12px
-}
-.logo{font-size:25px;font-weight:bold;color:#bd8aff}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-nav a:hover{color:#bd8aff}
-.hero{
-  min-height:75vh;display:flex;align-items:center;
-  padding:70px 8%;gap:35px;
-  background:radial-gradient(circle at 75% 30%,#35106b,transparent 45%);
-}
-.hero-content{max-width:650px}
-.tag{color:#c99aff;letter-spacing:3px}
-h1{font-size:clamp(48px,8vw,85px);line-height:1.05;margin:18px 0}
-h1 span{color:#ae65ff}
-p{color:#c5bbdf}
-.btn{
-  display:inline-block;margin-top:22px;padding:13px 25px;
-  background:linear-gradient(120deg,#7024df,#b45cff);
-  color:white;text-decoration:none;border:0;border-radius:9px;
-  cursor:pointer;font-weight:bold
-}
-.btn:hover{opacity:.85}
-section{padding:75px 8%}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{font-size:34px;margin-bottom:8px}
-.grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:20px
-}
-.card{
-  background:#15102e;border:1px solid #432477;
-  border-radius:14px;padding:25px;
-  transition:.2s
-}
-.card:hover{transform:translateY(-5px);border-color:#b45cff}
-.card h3{margin:12px 0}
-.icon{font-size:32px;color:#c28bff}
-.portfolio .card{background:linear-gradient(145deg,#21104c,#100c28)}
-.about{
-  display:grid;grid-template-columns:1fr 1fr;
-  gap:35px;align-items:center
-}
-.about-box{
-  min-height:260px;display:grid;place-items:center;
-  font-size:40px;font-weight:bold;color:#c18aff;
-  background:linear-gradient(135deg,#25105b,#6022a7);
-  border-radius:16px;border:1px solid #9250df
-}
-form{display:grid;gap:13px;max-width:650px;margin:auto}
-input,textarea,select{
-  width:100%;padding:14px;border-radius:8px;
-  border:1px solid #56338a;background:#110c29;
-  color:white;font:inherit
-}
-textarea{min-height:110px;resize:vertical}
-footer{
-  padding:30px 8%;text-align:center;
-  background:#0d0825;border-top:1px solid #39206c
-}
-.note{font-size:13px;margin-top:12px}
-@media(max-width:700px){
-  nav{justify-content:center}
-  .hero{min-height:65vh;padding:55px 7%}
-  .about{grid-template-columns:1fr}
-  section{padding:55px 7%}
-}
+:root{--bg:#08051b;--panel:#100b29;--panel2:#171039;--line:#38206c;--purple:#9b35ff;--pink:#d35cff;--text:#f7f2ff;--muted:#b9add4;--glow:0 0 32px #8d22ff55}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 75% 12%,#32106455,transparent 35%),radial-gradient(ellipse at 5% 50%,#25105a44,transparent 40%),var(--bg);color:var(--text);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}
+.wrap{width:min(1180px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:50;background:#09061beF;backdrop-filter:blur(16px);border-bottom:1px solid #542b8a66}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:22px;letter-spacing:1px}.brandmark{width:40px;height:32px;filter:drop-shadow(0 0 10px #a23cff)}.navlinks{display:flex;gap:23px;align-items:center}.navlinks a{font-size:13px;color:#e5dcf5}.navlinks a:hover,.navlinks a.active{color:#d99aff}.navlinks a.active:after{content:"";display:block;height:2px;background:var(--pink);margin-top:5px}.navbtn,.btn{border:1px solid #a13cff;border-radius:10px;padding:10px 17px;background:linear-gradient(120deg,#6b10d9,#ad25ff);color:white;font-weight:700;box-shadow:0 0 20px #8a20ff55;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn:hover,.navbtn:hover{filter:brightness(1.18);transform:translateY(-2px)}.btn.ghost{background:#160d35;border-color:#9a35ed;box-shadow:none}.menu{display:none;background:transparent;color:white;border:1px solid var(--line);padding:8px 11px;border-radius:8px}
+.hero{min-height:570px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:28px;padding:55px 0 38px;position:relative}.eyebrow{display:inline-block;padding:6px 14px;border:1px solid #7227c9;background:#280d58;border-radius:30px;color:#d7a2ff;font-size:13px;letter-spacing:.4px}.hero h1{font-size:clamp(48px,7vw,86px);line-height:.98;letter-spacing:-3px;margin:18px 0 10px}.gradient{background:linear-gradient(90deg,#fff,#c98aff 55%,#8d43ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero h2{font-size:clamp(22px,3vw,34px);line-height:1.2;margin:0 0 15px}.hero h2 span{color:#c17aff}.lead{color:#ded5ef;max-width:510px;font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.visual{height:420px;position:relative;display:grid;place-items:center;perspective:1000px}.orbit{position:absolute;width:360px;height:110px;border:1px solid #a33aff99;border-radius:50%;transform:rotate(-17deg);box-shadow:0 0 25px #8525ff77,inset 0 0 18px #8525ff44}.orbit.o2{width:440px;height:160px;transform:rotate(22deg);opacity:.5}.laptop{position:relative;width:min(390px,90%);transform:rotateY(-17deg) rotateX(7deg);animation:float 5s ease-in-out infinite;filter:drop-shadow(0 22px 32px #6b16ff66)}.screen{height:245px;border:7px solid #25203e;border-bottom:12px solid #393052;border-radius:15px 15px 7px 7px;background:radial-gradient(circle at 50% 45%,#26105c,#05040f 65%);display:grid;place-items:center;box-shadow:inset 0 0 35px #852aff33}.screen .brandmark{width:145px;height:110px}.base{height:17px;background:linear-gradient(#8e82aa,#2b2442 50%,#110e21);clip-path:polygon(5% 0,95% 0,100% 100%,0 100%);border-radius:0 0 12px 12px}.base:after{content:"";display:block;margin:auto;width:70px;height:5px;background:#6e638c;border-radius:0 0 6px 6px}.spark{position:absolute;width:8px;height:8px;border-radius:50%;background:#d6a4ff;box-shadow:0 0 20px 8px #8c27ff;animation:blink 2s infinite}.s1{top:15%;left:13%}.s2{right:8%;top:25%;animation-delay:.8s}.s3{bottom:17%;left:20%;animation-delay:1.3s}@keyframes float{0%,100%{transform:translateY(0) rotateY(-17deg) rotateX(7deg)}50%{transform:translateY(-15px) rotateY(-11deg) rotateX(4deg)}}@keyframes blink{50%{opacity:.25;transform:scale(.5)}}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:5px 0 32px}.feature,.card{background:linear-gradient(145deg,#171039dd,#0e0a24);border:1px solid #382064;border-radius:13px}.feature{padding:16px;display:flex;gap:12px;align-items:center}.ico{font-size:25px;color:#c17aff;filter:drop-shadow(0 0 8px #9c31ff)}.feature b{display:block;font-size:13px}.feature small{color:var(--muted);font-size:11px}
+.section{padding:48px 0}.sectionhead{text-align:center;margin:0 auto 25px}.sectionhead h2{font-size:clamp(27px,4vw,36px);margin:0 0 4px}.sectionhead p{margin:0;color:var(--muted);font-size:13px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{padding:19px;transition:.25s;transform-style:preserve-3d}.card:hover{border-color:#a54aff;box-shadow:var(--glow);transform:translateY(-5px)}.card h3{font-size:14px;margin:8px 0 3px}.card p{font-size:12px;color:var(--muted);margin:0}.card .ico{font-size:27px}.project{padding:9px}.thumb{height:115px;border-radius:8px;display:grid;place-items:center;font-size:40px;background:radial-gradient(circle at 30% 20%,#6a37c9,#141039 70%);border:1px solid #4b2b82;margin-bottom:10px;overflow:hidden}.project:nth-child(2) .thumb{background:linear-gradient(135deg,#0d244f,#235bb0,#10102b)}.project:nth-child(3) .thumb{background:linear-gradient(135deg,#31106d,#101b4a)}.project:nth-child(4) .thumb{background:linear-gradient(135deg,#3b1b62,#123d53)}.project:nth-child(5) .thumb{background:linear-gradient(135deg,#6b225d,#241044)}.project:nth-child(6) .thumb{background:linear-gradient(135deg,#143f70,#171039)}.project .category{font-size:10px;color:#d09aff}.textlink{display:inline-block;color:#d39aff;font-size:11px;margin-top:8px}.banner{margin:35px 0;padding:22px 25px;border:1px solid #6524a9;border-radius:13px;background:linear-gradient(100deg,#350a77,#170b3b 70%);display:flex;align-items:center;gap:16px}.banner .grow{flex:1}.banner b{display:block}.banner p{font-size:12px;color:#c7b8e1;margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.aboutart{min-height:290px;border-radius:16px;border:1px solid #62329b;background:linear-gradient(140deg,#100a2b,#37136d 65%,#08051b);display:grid;place-items:center;font-size:42px;font-weight:900;letter-spacing:3px;text-shadow:0 0 25px #bd5aff;box-shadow:var(--glow)}.checks{padding-left:18px;color:#e7d9ff}.checks li{margin:7px 0}.bloggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.blogart{height:130px;border-radius:9px;background:linear-gradient(135deg,#0d2861,#6720ad);display:grid;place-items:center;font-size:38px;margin-bottom:12px}.contactinfo p{margin:0 0 16px}.contactinfo b{display:block;color:#fff}.contactinfo span{font-size:13px;color:var(--muted)}.formcard{padding:20px}.field{display:grid;gap:5px;margin-bottom:12px}.field label{font-size:12px;color:#c9bce2}.field input,.field textarea,.field select{width:100%;background:#0a071d;color:#fff;border:1px solid #493077;border-radius:8px;padding:11px;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:#bf69ff;box-shadow:0 0 0 3px #a23cff22}.field textarea{min-height:95px;resize:vertical}.twofields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.status{font-size:12px;color:#d9b5ff;margin-top:9px;min-height:18px}.hp{position:absolute;left:-9999px}footer{border-top:1px solid #382064;padding:28px 0 18px;margin-top:30px;background:#09061a}.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.4fr;gap:20px}.footgrid h4{font-size:13px;margin:0 0 8px}.footgrid p,.footgrid a{font-size:11px;color:var(--muted);display:block}.copyright{text-align:center;color:#8e83a8;font-size:10px;margin-top:22px}
+.dialog{width:min(460px,92vw);border:1px solid #8b3bdb;border-radius:15px;background:#100a29;color:white;padding:24px;box-shadow:0 0 60px #7d20d988}.dialog::backdrop{background:#03010bcc;backdrop-filter:blur(5px)}.dialog h2{margin:0 0 14px}.dash{display:grid;grid-template-columns:180px 1fr;gap:15px}.sidebar,.dashmain{background:#100b29;border:1px solid var(--line);border-radius:12px;padding:15px}.sidebar button{display:block;width:100%;text-align:left;background:transparent;color:#c9bce2;border:0;padding:9px;border-radius:7px;cursor:pointer}.sidebar button.active,.sidebar button:hover{background:#7020d8;color:white}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stats .card{padding:14px}.stats strong{font-size:22px;display:block}.muted{color:var(--muted);font-size:12px}.toast{padding:10px;border:1px solid #6c399c;border-radius:8px;background:#1a1039;color:#e6d3ff;font-size:12px;margin-top:10px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){.navlinks{gap:12px}.hero{grid-template-columns:1fr}.visual{height:330px}.features{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.nav{height:auto;min-height:65px;flex-wrap:wrap;padding:12px 0}.menu{display:block}.navlinks{display:none;width:100%;flex-direction:column;align-items:flex-start;padding:10px 0}.navlinks.open{display:flex}.navlinks a{margin:0}.hero{padding-top:40px;min-height:auto}.hero h1{letter-spacing:-2px}.visual{height:275px}.screen{height:180px}.features,.cards,.bloggrid,.split,.dash{grid-template-columns:1fr}.feature{padding:13px}.twofields{grid-template-columns:1fr}.banner{align-items:flex-start;flex-wrap:wrap}.stats{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
-
 <body>
-
-<nav>
-  <div class="logo">NUVYRA</div>
-  <div>
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </div>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="#home" aria-label="NUVYRA home">
+<svg class="brandmark" viewBox="0 0 112 80" aria-hidden="true"><defs><linearGradient id="logoGrad"><stop stop-color="#4e5bff"/><stop offset=".55" stop-color="#9c31ff"/><stop offset="1" stop-color="#e58cff"/></linearGradient></defs><path d="M5 72 23 7h13l43 65h-15L35 27 23 72zM77 72 95 7h13L90 72z" fill="url(#logoGrad)"/></svg>NUVYRA</a>
+<button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="navlinks" id="navlinks" aria-label="Main navigation">
+<a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#blog">Blog</a><a href="#about">About</a><a href="#contact">Contact</a>
 </nav>
+<button class="navbtn" id="adminOpen">♟ Admin Login</button>
+</div></header>
 
-<main>
+<main class="wrap">
 <section class="hero" id="home">
-  <div class="hero-content">
-    <div class="tag">INNOVATE • DEVELOP • GROW</div>
-    <h1>Build Your <span>Digital</span> Future.</h1>
-    <p>
-      NUVYRA creates modern, responsive and powerful websites
-      to help businesses grow in the digital world.
-    </p>
-    <a class="btn" href="#contact">Get Started →</a>
-  </div>
+<div>
+<span class="eyebrow">Innovate • Develop • Grow</span>
+<h1 class="gradient">NUVYRA</h1>
+<h2>Premium Web Development &amp;<br><span>Digital Solutions.</span></h2>
+<p class="lead">We build modern, fast and secure websites, web apps and digital platforms to grow your business.</p>
+<div class="actions"><button class="btn" data-scroll="#contact">Get Started →</button><button class="btn ghost" data-scroll="#portfolio">▶ Watch Demo</button></div>
+</div>
+<div class="visual" aria-label="Animated 3D-style NUVYRA laptop illustration">
+<div class="orbit"></div><div class="orbit o2"></div><i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i>
+<div class="laptop"><div class="screen"><svg class="brandmark" viewBox="0 0 112 80" aria-hidden="true"><path d="M5 72 23 7h13l43 65h-15L35 27 23 72zM77 72 95 7h13L90 72z" fill="#873cff"/></svg></div><div class="base"></div></div>
+</div>
 </section>
 
-<section id="services">
-  <div class="heading">
-    <h2>Our Services</h2>
-    <p>Everything your business needs to grow online.</p>
-  </div>
-  <div class="grid">
-    <div class="card">
-      <div class="icon">💻</div>
-      <h3>Website Development</h3>
-      <p>Modern and responsive websites for your business.</p>
-    </div>
-    <div class="card">
-      <div class="icon">🛡️</div>
-      <h3>Web Applications</h3>
-      <p>Powerful web applications built around your needs.</p>
-    </div>
-    <div class="card">
-      <div class="icon">🎨</div>
-      <h3>UI/UX Design</h3>
-      <p>Beautiful and user-friendly digital experiences.</p>
-    </div>
-    <div class="card">
-      <div class="icon">🛒</div>
-      <h3>E-Commerce</h3>
-      <p>Online stores designed to help you sell more.</p>
-    </div>
-    <div class="card">
-      <div class="icon">🚀</div>
-      <h3>SEO Optimization</h3>
-      <p>Improve your website's search visibility.</p>
-    </div>
-    <div class="card">
-      <div class="icon">☁️</div>
-      <h3>Cloud Solutions</h3>
-      <p>Scalable solutions for your digital projects.</p>
-    </div>
-  </div>
+<div class="features reveal">
+<div class="feature"><span class="ico">ϟ</span><div><b>Fast Performance</b><small>Lightning fast websites</small></div></div>
+<div class="feature"><span class="ico">◈</span><div><b>Security Focused</b><small>Safer by design</small></div></div>
+<div class="feature"><span class="ico">▣</span><div><b>Fully Responsive</b><small>Perfect on all devices</small></div></div>
+<div class="feature"><span class="ico">◉</span><div><b>Reliable Support</b><small>Here when you need us</small></div></div>
+</div>
+
+<section class="section reveal" id="services">
+<div class="sectionhead"><h2>Our Services</h2><p>From concept to launch — we provide complete web solutions.</p></div>
+<div class="cards">
+<div class="card"><span class="ico">▣</span><h3>Website Development</h3><p>Modern &amp; scalable websites.</p></div>
+<div class="card"><span class="ico">◈</span><h3>Web Applications</h3><p>Powerful and reliable web applications.</p></div>
+<div class="card"><span class="ico">⌘</span><h3>UI/UX Design</h3><p>Create stunning and user-friendly designs.</p></div>
+<div class="card"><span class="ico">🚀</span><h3>Digital Marketing</h3><p>Grow your business with smart strategies.</p></div>
+<div class="card"><span class="ico">🛒</span><h3>E-Commerce Solutions</h3><p>Start and scale your online store.</p></div>
+<div class="card"><span class="ico">⌕</span><h3>SEO Optimization</h3><p>Reach higher on Google.</p></div>
+<div class="card"><span class="ico">☁</span><h3>Cloud Solutions</h3><p>Secure and scalable cloud services.</p></div>
+<div class="card"><span class="ico">⟨/⟩</span><h3>Custom Solutions</h3><p>Tailored to your unique needs.</p></div>
+</div>
+<div class="banner"><span class="ico">🏆</span><div class="grow"><b>Your Success, Our Priority</b><p>We deliver quality, innovation and reliability.</p></div><button class="btn" data-scroll="#contact">Get Started →</button></div>
 </section>
 
-<section id="portfolio" class="portfolio">
-  <div class="heading">
-    <h2>Our Portfolio</h2>
-    <p>Some examples of the work we can create.</p>
-  </div>
-  <div class="grid">
-    <div class="card">
-      <div class="icon">🏢</div>
-      <h3>Business Website</h3>
-      <p>A professional online presence for a company.</p>
-    </div>
-    <div class="card">
-      <div class="icon">🛍️</div>
-      <h3>E-Commerce Store</h3>
-      <p>A modern online shopping experience.</p>
-    </div>
-    <div class="card">
-      <div class="icon">📊</div>
-      <h3>Admin Dashboard</h3>
-      <p>A clean dashboard for managing information.</p>
-    </div>
-  </div>
+<section class="section reveal" id="portfolio">
+<div class="sectionhead"><h2>Our Portfolio</h2><p>A showcase of our creative concepts and sample projects.</p></div>
+<div class="cards">
+<div class="card project"><div class="thumb">🖥️</div><h3>Business Website</h3><p>Modern corporate site</p><span class="textlink">Concept project</span></div>
+<div class="card project"><div class="thumb">👟</div><h3>E-Commerce Store</h3><p>Online shopping platform</p><span class="textlink">Concept project</span></div>
+<div class="card project"><div class="thumb">📊</div><h3>Dashboard UI</h3><p>Admin panel design</p><span class="textlink">Concept project</span></div>
+<div class="card project"><div class="thumb">🏙️</div><h3>Agency Website</h3><p>Digital agency site</p><span class="textlink">Concept project</span></div>
+<div class="card project"><div class="thumb">🌐</div><h3>Portfolio Website</h3><p>Creative portfolio</p><span class="textlink">Concept project</span></div>
+<div class="card project"><div class="thumb">💡</div><h3>Tech Blog</h3><p>News and articles</p><span class="textlink">Concept project</span></div>
+</div>
 </section>
 
-<section id="about">
-  <div class="about">
-    <div>
-      <h2>About NUVYRA</h2>
-      <p>
-        We believe technology should help businesses move forward.
-        Our goal is to build digital experiences that are modern,
-        reliable and easy to use.
-      </p>
-      <p style="margin-top:15px">
-        Innovation, quality and customer satisfaction are at the
-        heart of everything we do.
-      </p>
-      <a class="btn" href="#contact">Work With Us</a>
-    </div>
-    <div class="about-box">NUVYRA</div>
-  </div>
+<section class="section reveal" id="blog">
+<div class="sectionhead"><h2>Our Blog</h2><p>Latest insights, tips and updates.</p></div>
+<div class="bloggrid">
+<article class="card"><div class="blogart">💻</div><h3>Web Development Tips</h3><p>Boost your productivity with better workflows.</p></article>
+<article class="card"><div class="blogart">🤖</div><h3>AI in Web Development</h3><p>How new tools are changing the web.</p></article>
+<article class="card"><div class="blogart">🧰</div><h3>Best Tools for Developers</h3><p>A practical toolkit for modern developers.</p></article>
+</div>
 </section>
 
-<section id="contact">
-  <div class="heading">
-    <h2>Start Your Project</h2>
-    <p>Tell us what you need and let's discuss your idea.</p>
-  </div>
+<section class="section reveal" id="about">
+<div class="split"><div><div class="sectionhead" style="text-align:left"><h2>About NUVYRA</h2><p>Building a better digital future together.</p></div>
+<p>NUVYRA is a digital solutions brand focused on modern, reliable and scalable websites and web experiences. Our goal is to help businesses and individuals build a confident online presence.</p>
+<ul class="checks"><li>Innovation driven</li><li>Client focused</li><li>Quality minded</li><li>Responsive experiences</li></ul>
+<button class="btn" data-scroll="#contact">Let's Work Together →</button></div>
+<div class="aboutart">NUVYRA ✦</div></div>
+</section>
 
-  <form id="projectForm">
-    <input name="name" placeholder="Your Full Name" required maxlength="100">
-    <input name="email" type="email" placeholder="Your Email Address" required>
-    <input name="company" placeholder="Company Name (Optional)">
-    <select name="type" required>
-      <option value="">Select Website Type</option>
-      <option>Business Website</option>
-      <option>E-Commerce Website</option>
-      <option>Portfolio Website</option>
-      <option>Web Application</option>
-      <option>Other</option>
-    </select>
-    <textarea name="details" placeholder="Describe your project and requirements..." required></textarea>
-    <button class="btn" type="submit">Submit Project Request →</button>
-    <p class="note" id="formMessage">
-      Note: Connect a secure backend or form service to receive submissions.
-    </p>
-  </form>
+<section class="section reveal" id="contact">
+<div class="sectionhead"><h2>Get in Touch</h2><p>We'd love to hear about your project.</p></div>
+<div class="split">
+<div class="contactinfo">
+<p><b>✉ Email Us</b><span>Replace this with your official business email.</span></p>
+<p><b>☎ Contact</b><span>Add your business phone or WhatsApp number.</span></p>
+<p><b>⌖ Location</b><span>Lahore, Pakistan</span></p>
+<p class="muted">Your inquiry form needs a secure backend endpoint before it can deliver messages.</p>
+</div>
+<form class="card formcard" id="inquiryForm">
+<div class="twofields"><div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" maxlength="100" required></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="160" required></div></div>
+<div class="twofields"><div class="field"><label for="company">Company</label><input id="company" name="company" maxlength="120"></div><div class="field"><label for="kind">Project type</label><select id="kind" name="kind"><option>Business Website</option><option>E-Commerce</option><option>Web Application</option><option>Portfolio</option><option>Other</option></select></div></div>
+<div class="field"><label for="details">Project requirements</label><textarea id="details" name="details" maxlength="2500" required></textarea></div>
+<input class="hp" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Send Project Request →</button>
+<div class="status" id="formStatus" role="status" aria-live="polite"></div>
+</form>
+</div>
 </section>
 </main>
 
-<footer>
-  <div class="logo">NUVYRA</div>
-  <p>Innovate • Develop • Grow</p>
-  <p class="note">© 2026 NUVYRA. All Rights Reserved.</p>
-</footer>
+<footer><div class="wrap"><div class="footgrid">
+<div><a class="brand" href="#home">NUVYRA</a><p>Modern websites and digital solutions.</p></div>
+<div><h4>Quick Links</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a></div>
+<div><h4>Explore</h4><a href="#blog">Blog</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+<div><h4>Let's Connect</h4><p>Contact details can be configured when the backend is connected.</p></div>
+</div><div class="copyright">© 2026 NUVYRA. All rights reserved.</div></div></footer>
+
+<dialog class="dialog" id="loginDialog">
+<h2>Admin Login</h2><p class="muted">Frontend preview only. Real authentication must be configured on a secure server.</p>
+<form id="loginForm">
+<div class="field"><label for="adminEmail">Admin email</label><input id="adminEmail" type="email" autocomplete="username" required></div>
+<div class="field"><label for="adminPassword">Password</label><input id="adminPassword" type="password" autocomplete="current-password" required></div>
+<button class="btn" type="submit">Login to preview dashboard</button>
+<button class="btn ghost" type="button" id="closeLogin">Close</button>
+<div class="status" id="loginStatus" role="status"></div>
+</form></dialog>
+
+<dialog class="dialog" id="dashboardDialog" style="width:min(850px,95vw)">
+<h2>NUVYRA Admin Preview</h2><p class="muted">Sample dashboard only — not connected to a database.</p>
+<div class="dash"><aside class="sidebar"><button class="active">Dashboard</button><button>Projects</button><button>Blog</button><button>Services</button><button>Settings</button><button id="logout">Logout</button></aside>
+<div class="dashmain"><div class="stats"><div class="card"><strong>12</strong><span class="muted">Projects</span></div><div class="card"><strong>24</strong><span class="muted">Posts</span></div><div class="card"><strong>8</strong><span class="muted">Services</span></div><div class="card"><strong>4.8K</strong><span class="muted">Visitors</span></div></div><h3 style="margin-top:18px">Welcome to NUVYRA</h3><p class="muted">Connect a protected admin backend to manage live website content.</p></div></div>
+</dialog>
 
 <script>
 "use strict";
 
-document.getElementById("projectForm").addEventListener("submit", function(e){
-  e.preventDefault();
-  document.getElementById("formMessage").textContent =
-    "Your form is ready, but a secure backend is required to send your request. No data has been sent.";
-});
-</script>
+/* OPTIONAL BACKEND:
+   Set this to your own HTTPS API endpoint after deploying a secure backend.
+   Never put database passwords, private API keys, or admin secrets in this file.
+*/
+const INQUIRY_ENDPOINT = "";
 
+const menuBtn = document.getElementById("menuBtn");
+const navlinks = document.getElementById("navlinks");
+menuBtn.addEventListener("click", () => {
+  const opened = navlinks.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", String(opened));
+});
+navlinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+  navlinks.classList.remove("open");
+  menuBtn.setAttribute("aria-expanded","false");
+}));
+document.querySelectorAll("[data-scroll]").forEach(button => {
+  button.addEventListener("click", () => document.querySelector(button.dataset.scroll)?.scrollIntoView({behavior:"smooth"}));
+});
+
+/* Subtle 3D card tilt on pointer devices; disabled for reduced-motion users. */
+if (matchMedia("(hover:hover) and (pointer:fine)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll(".card").forEach(card => {
+    card.addEventListener("pointermove", event => {
+      const r = card.getBoundingClientRect();
+      const x = (event.clientX-r.left)/r.width-.5;
+      const y = (event.clientY-r.top)/r.height-.5;
+      card.style.transform = `perspective(700px) rotateY(${x*5}deg) rotateX(${-y*5}deg) translateY(-3px)`;
+    });
+    card.addEventListener("pointerleave", () => card.style.transform = "");
+  });
+}
+
+/* Reveal sections as they enter the viewport. */
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){entry.target.classList.add("visible");revealObserver.unobserve(entry.target);}
+  });
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+/* Active navigation state. */
+const sectionObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) {
+      navlinks.querySelectorAll("a").forEach(a => a.classList.toggle("active",a.getAttribute("href")==="#"+entry.target.id));
+    }
+  });
+},{rootMargin:"-35% 0px -55% 0px"});
+document.querySelectorAll("main section[id]").forEach(s => sectionObserver.observe(s));
+
+/* Contact form: validates locally. It does not claim to send until backend is configured. */
+document.getElementById("inquiryForm").addEventListener("submit", async event => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const status = document.getElementById("formStatus");
+  if(form.elements.website_url.value){status.textContent="Request rejected.";return;}
+  if(!form.reportValidity()) return;
+  if(!INQUIRY_ENDPOINT){status.textContent="Preview mode: form is valid, but no backend is connected. Nothing has been sent.";return;}
+  status.textContent="Sending…";
+  try {
+    const data = Object.fromEntries(new FormData(form).entries());
+    const response = await fetch(INQUIRY_ENDPOINT,{
+      method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify(data),credentials:"omit",redirect:"error"
+    });
+    if(!response.ok) throw new Error("Request failed");
+    status.textContent="Your request was submitted successfully.";
+    form.reset();
+  } catch {
+    status.textContent="Could not send your request. Please try again later.";
+  }
+});
+
+/* Demo login is intentionally disabled. Do not add real credentials to frontend code. */
+const loginDialog = document.getElementById("loginDialog");
+const dashboardDialog = document.getElementById("dashboardDialog");
+document.getElementById("adminOpen").addEventListener("click",()=>loginDialog.showModal());
+document.getElementById("closeLogin").addEventListener("click",()=>loginDialog.close());
+document.getElementById("loginForm").addEventListener("submit",event=>{
+  event.preventDefault();
+  document.getElementById("loginStatus").textContent="Admin authentication is not enabled in this static preview. Configure server-side authentication before use.";
+});
+document.getElementById("logout").addEventListener("click",()=>dashboardDialog.close());
+</script>
 </body>
 </html>
