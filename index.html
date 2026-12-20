@@ -30,7 +30,6 @@
 </nav>
 <button class="navbtn" id="adminOpen">♟ Admin Login</button>
 </div></header>
-
 <main class="wrap">
 <section class="hero" id="home">
 <div>
@@ -45,14 +44,12 @@
 <div class="laptop"><div class="screen"><svg class="brandmark" viewBox="0 0 112 80" aria-hidden="true"><path d="M5 72 23 7h13l43 65h-15L35 27 23 72zM77 72 95 7h13L90 72z" fill="#873cff"/></svg></div><div class="base"></div></div>
 </div>
 </section>
-
 <div class="features reveal">
 <div class="feature"><span class="ico">ϟ</span><div><b>Fast Performance</b><small>Lightning fast websites</small></div></div>
 <div class="feature"><span class="ico">◈</span><div><b>Security Focused</b><small>Safer by design</small></div></div>
 <div class="feature"><span class="ico">▣</span><div><b>Fully Responsive</b><small>Perfect on all devices</small></div></div>
 <div class="feature"><span class="ico">◉</span><div><b>Reliable Support</b><small>Here when you need us</small></div></div>
 </div>
-
 <section class="section reveal" id="services">
 <div class="sectionhead"><h2>Our Services</h2><p>From concept to launch — we provide complete web solutions.</p></div>
 <div class="cards">
@@ -67,7 +64,6 @@
 </div>
 <div class="banner"><span class="ico">🏆</span><div class="grow"><b>Your Success, Our Priority</b><p>We deliver quality, innovation and reliability.</p></div><button class="btn" data-scroll="#contact">Get Started →</button></div>
 </section>
-
 <section class="section reveal" id="portfolio">
 <div class="sectionhead"><h2>Our Portfolio</h2><p>A showcase of our creative concepts and sample projects.</p></div>
 <div class="cards">
@@ -79,7 +75,6 @@
 <div class="card project"><div class="thumb">💡</div><h3>Tech Blog</h3><p>News and articles</p><span class="textlink">Concept project</span></div>
 </div>
 </section>
-
 <section class="section reveal" id="blog">
 <div class="sectionhead"><h2>Our Blog</h2><p>Latest insights, tips and updates.</p></div>
 <div class="bloggrid">
@@ -88,7 +83,6 @@
 <article class="card"><div class="blogart">🧰</div><h3>Best Tools for Developers</h3><p>A practical toolkit for modern developers.</p></article>
 </div>
 </section>
-
 <section class="section reveal" id="about">
 <div class="split"><div><div class="sectionhead" style="text-align:left"><h2>About NUVYRA</h2><p>Building a better digital future together.</p></div>
 <p>NUVYRA is a digital solutions brand focused on modern, reliable and scalable websites and web experiences. Our goal is to help businesses and individuals build a confident online presence.</p>
@@ -96,7 +90,6 @@
 <button class="btn" data-scroll="#contact">Let's Work Together →</button></div>
 <div class="aboutart">NUVYRA ✦</div></div>
 </section>
-
 <section class="section reveal" id="contact">
 <div class="sectionhead"><h2>Get in Touch</h2><p>We'd love to hear about your project.</p></div>
 <div class="split">
@@ -117,14 +110,12 @@
 </div>
 </section>
 </main>
-
 <footer><div class="wrap"><div class="footgrid">
 <div><a class="brand" href="#home">NUVYRA</a><p>Modern websites and digital solutions.</p></div>
 <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a></div>
 <div><h4>Explore</h4><a href="#blog">Blog</a><a href="#about">About</a><a href="#contact">Contact</a></div>
 <div><h4>Let's Connect</h4><p>Contact details can be configured when the backend is connected.</p></div>
 </div><div class="copyright">© 2026 NUVYRA. All rights reserved.</div></div></footer>
-
 <dialog class="dialog" id="loginDialog">
 <h2>Admin Login</h2><p class="muted">Frontend preview only. Real authentication must be configured on a secure server.</p>
 <form id="loginForm">
@@ -134,98 +125,80 @@
 <button class="btn ghost" type="button" id="closeLogin">Close</button>
 <div class="status" id="loginStatus" role="status"></div>
 </form></dialog>
-
 <dialog class="dialog" id="dashboardDialog" style="width:min(850px,95vw)">
 <h2>NUVYRA Admin Preview</h2><p class="muted">Sample dashboard only — not connected to a database.</p>
 <div class="dash"><aside class="sidebar"><button class="active">Dashboard</button><button>Projects</button><button>Blog</button><button>Services</button><button>Settings</button><button id="logout">Logout</button></aside>
 <div class="dashmain"><div class="stats"><div class="card"><strong>12</strong><span class="muted">Projects</span></div><div class="card"><strong>24</strong><span class="muted">Posts</span></div><div class="card"><strong>8</strong><span class="muted">Services</span></div><div class="card"><strong>4.8K</strong><span class="muted">Visitors</span></div></div><h3 style="margin-top:18px">Welcome to NUVYRA</h3><p class="muted">Connect a protected admin backend to manage live website content.</p></div></div>
 </dialog>
-
 <script>
 "use strict";
-
-/* OPTIONAL BACKEND:
-   Set this to your own HTTPS API endpoint after deploying a secure backend.
-   Never put database passwords, private API keys, or admin secrets in this file.
-*/
 const INQUIRY_ENDPOINT = "";
-
 const menuBtn = document.getElementById("menuBtn");
 const navlinks = document.getElementById("navlinks");
 menuBtn.addEventListener("click", () => {
-  const opened = navlinks.classList.toggle("open");
-  menuBtn.setAttribute("aria-expanded", String(opened));
+const opened = navlinks.classList.toggle("open");
+menuBtn.setAttribute("aria-expanded", String(opened));
 });
 navlinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
-  navlinks.classList.remove("open");
-  menuBtn.setAttribute("aria-expanded","false");
+navlinks.classList.remove("open");
+menuBtn.setAttribute("aria-expanded","false");
 }));
 document.querySelectorAll("[data-scroll]").forEach(button => {
-  button.addEventListener("click", () => document.querySelector(button.dataset.scroll)?.scrollIntoView({behavior:"smooth"}));
+button.addEventListener("click", () => document.querySelector(button.dataset.scroll)?.scrollIntoView({behavior:"smooth"}));
 });
-
-/* Subtle 3D card tilt on pointer devices; disabled for reduced-motion users. */
 if (matchMedia("(hover:hover) and (pointer:fine)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  document.querySelectorAll(".card").forEach(card => {
-    card.addEventListener("pointermove", event => {
-      const r = card.getBoundingClientRect();
-      const x = (event.clientX-r.left)/r.width-.5;
-      const y = (event.clientY-r.top)/r.height-.5;
-      card.style.transform = `perspective(700px) rotateY(${x*5}deg) rotateX(${-y*5}deg) translateY(-3px)`;
-    });
-    card.addEventListener("pointerleave", () => card.style.transform = "");
-  });
+document.querySelectorAll(".card").forEach(card => {
+card.addEventListener("pointermove", event => {
+const r = card.getBoundingClientRect();
+const x = (event.clientX-r.left)/r.width-.5;
+const y = (event.clientY-r.top)/r.height-.5;
+card.style.transform = `perspective(700px) rotateY(${x*5}deg) rotateX(${-y*5}deg) translateY(-3px)`;
+});
+card.addEventListener("pointerleave", () => card.style.transform = "");
+});
 }
-
-/* Reveal sections as they enter the viewport. */
 const revealObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if(entry.isIntersecting){entry.target.classList.add("visible");revealObserver.unobserve(entry.target);}
-  });
+entries.forEach(entry => {
+if(entry.isIntersecting){entry.target.classList.add("visible");revealObserver.unobserve(entry.target);}
+});
 },{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
-
-/* Active navigation state. */
 const sectionObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if(entry.isIntersecting) {
-      navlinks.querySelectorAll("a").forEach(a => a.classList.toggle("active",a.getAttribute("href")==="#"+entry.target.id));
-    }
-  });
+entries.forEach(entry => {
+if(entry.isIntersecting) {
+navlinks.querySelectorAll("a").forEach(a => a.classList.toggle("active",a.getAttribute("href")==="#"+entry.target.id));
+}
+});
 },{rootMargin:"-35% 0px -55% 0px"});
 document.querySelectorAll("main section[id]").forEach(s => sectionObserver.observe(s));
-
-/* Contact form: validates locally. It does not claim to send until backend is configured. */
 document.getElementById("inquiryForm").addEventListener("submit", async event => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  const status = document.getElementById("formStatus");
-  if(form.elements.website_url.value){status.textContent="Request rejected.";return;}
-  if(!form.reportValidity()) return;
-  if(!INQUIRY_ENDPOINT){status.textContent="Preview mode: form is valid, but no backend is connected. Nothing has been sent.";return;}
-  status.textContent="Sending…";
-  try {
-    const data = Object.fromEntries(new FormData(form).entries());
-    const response = await fetch(INQUIRY_ENDPOINT,{
-      method:"POST",headers:{"Content-Type":"application/json"},
-      body:JSON.stringify(data),credentials:"omit",redirect:"error"
-    });
-    if(!response.ok) throw new Error("Request failed");
-    status.textContent="Your request was submitted successfully.";
-    form.reset();
-  } catch {
-    status.textContent="Could not send your request. Please try again later.";
-  }
+event.preventDefault();
+const form = event.currentTarget;
+const status = document.getElementById("formStatus");
+if(form.elements.website_url.value){status.textContent="Request rejected.";return;}
+if(!form.reportValidity()) return;
+if(!INQUIRY_ENDPOINT){status.textContent="Preview mode: form is valid, but no backend is connected. Nothing has been sent.";return;}
+status.textContent="Sending…";
+try {
+const data = Object.fromEntries(new FormData(form).entries());
+const response = await fetch(INQUIRY_ENDPOINT,{
+method:"POST",headers:{"Content-Type":"application/json"},
+body:JSON.stringify(data),credentials:"omit",redirect:"error"
 });
-
-/* Demo login is intentionally disabled. Do not add real credentials to frontend code. */
+if(!response.ok) throw new Error("Request failed");
+status.textContent="Your request was submitted successfully.";
+form.reset();
+} catch {
+status.textContent="Could not send your request. Please try again later.";
+}
+});
 const loginDialog = document.getElementById("loginDialog");
 const dashboardDialog = document.getElementById("dashboardDialog");
 document.getElementById("adminOpen").addEventListener("click",()=>loginDialog.showModal());
 document.getElementById("closeLogin").addEventListener("click",()=>loginDialog.close());
 document.getElementById("loginForm").addEventListener("submit",event=>{
-  event.preventDefault();
-  document.getElementById("loginStatus").textContent="Admin authentication is not enabled in this static preview. Configure server-side authentication before use.";
+event.preventDefault();
+document.getElementById("loginStatus").textContent="Admin authentication is not enabled in this static preview. Configure server-side authentication before use.";
 });
 document.getElementById("logout").addEventListener("click",()=>dashboardDialog.close());
 </script>
